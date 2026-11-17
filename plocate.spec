@@ -154,6 +154,7 @@ fi
 %systemd_postun %{name}-updatedb.timer
 if [ $1 = 0 ]; then
 #Do stuff specific to uninstalls
+echo "this is an uninstallation..."
 else
 if [ $1 = 1 ]; then
 #Do stuff specific to upgrades
