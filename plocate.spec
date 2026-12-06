@@ -194,5 +194,6 @@ systemctl daemon-reload >/dev/null 2>&1 || :
 %files service-system
 %{_unitdir}/%{name}-updatedb.service
 %{_unitdir}/%{name}-updatedb.timer
+%{_unitdir}/%{name}-updatedb.path
 # >> files service-system
 # << files service-system

@@ -117,3 +117,4 @@ SubPackages:
       Files:
         - '%{_unitdir}/%{name}-updatedb.service'
         - '%{_unitdir}/%{name}-updatedb.timer'
+        - '%{_unitdir}/%{name}-updatedb.path'

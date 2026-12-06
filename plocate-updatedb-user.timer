@@ -1,6 +1,9 @@
 [Unit]
 Description=Run updatedb periodically (user only)
 
+# disable during updates
+ConditionPathExists=!/tmp/os-update-running
+
 [Timer]
 Persistent=false
 OnCalendar=06:00

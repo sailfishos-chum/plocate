@@ -1,0 +1,20 @@
+[Unit]
+Description=Run updatedb when packages have been installed or removed
+#After=packagekit.service
+Wants=plocate-updatedb.service
+
+# disable during updates
+ConditionPathExists=!/tmp/os-update-running
+
+ConditionPathExists=/var/log/zypp/history
+
+[Path]
+PathChanged=/var/log/zypp/history
+#TriggerLimitIntervalSec=20s
+#TriggerLimitBurst=1
+
+Unit=plocate-updatedb.service
+
+[Install]
+WantedBy=multi-user.target
+#Also=plocate-updatedb.service
